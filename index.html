@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Ford Ranger vs Toyota HiLux · Automotive Customer Intelligence Analytics</title><link rel="stylesheet" href="style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true"><b></b><b></b><b></b></span>Automotive Customer Intelligence</a><nav aria-label="Main"><a href="index.html" aria-current="page">Project</a><a href="privacy.html" >Privacy policy</a><a href="terms.html" >Terms of use</a></nav></div></header>
+<main id="main" class="wrap">
+<section class="hero">
+<div><p class="eyebrow">Australian automotive research</p>
+<h1>Ford Ranger <span>vs</span><br>Toyota HiLux</h1>
+<p class="intro">Which ownership concerns deserve a closer look, and how much does the answer depend on whose comments we count?</p>
+<p>This independent study will compare discussions of running costs, towing and servicing with Australian vehicle specifications and sales figures.</p>
+<a class="cta" href="#method">Explore the research plan <span aria-hidden="true">↓</span></a></div>
+<section class="demo" aria-labelledby="demo"><p class="eyebrow">Interactive example · Fictional data</p>
+<h2 id="demo">Whose opinion counts?</h2>
+<p>Two fictional reviews attract different numbers of comments. Change how each review contributes to the result.</p>
+<div class="switch" role="group" aria-label="Weighting method"><button type="button" aria-pressed="true" id="comments">Equal per comment</button><button type="button" aria-pressed="false" id="videos">Equal per video</button></div>
+<div class="bars"><div class="row"><strong>Review A</strong> 72 of 90 positive <b>80%</b></div><div class="track"><div style="width:80%"></div></div>
+<div class="row"><strong>Review B</strong> 2 of 10 positive <b>20%</b></div><div class="track"><div style="width:20%"></div></div></div>
+<div aria-live="polite" aria-atomic="true"><div class="result"><strong id="num">74%</strong><div>Positive share<br><span id="eq">74 of 100 comments</span></div></div>
+<p id="reason">Review A accounts for 90% of the comments, so it has more influence on the result.</p></div>
+<noscript>With equal weight per video, the mean of 80% and 20% is 50%. Enable JavaScript to switch methods.</noscript>
+</section></section>
+<section class="method" id="method"><p class="eyebrow">Research plan</p><h2>From a comment to a decision</h2>
+<div class="columns">
+<div><h3>Match comparable vehicles</h3><p>Compare the same model year, body style and powertrain where possible. Separate off-road tests from long-term ownership reviews.</p></div>
+<div><h3>Check the interpretation</h3><p>Code each feature separately. A driver can praise towing and criticise fuel use in the same sentence. Check a sample of labels by hand.</p></div>
+<div><h3>Explain the recommendation</h3><p>For each concern, record the evidence, trade-offs and next test. Explain why any major finding was set aside.</p></div>
+</div></section>
+<section class="note"><h2>Project status and data access</h2>
+<p>Automotive Customer Intelligence Analytics is in development. This public demonstration uses invented numbers. It contains no findings about either vehicle.</p>
+<p>The proposed private Python notebook would use <a href="https://www.youtube.com/">YouTube</a> API Services for public video metadata and comments. Any analysis, combination of data across channels or publication of results depends on permission for that use. This page makes no API calls.</p>
+<p>See the <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms of use</a>. This work is independent of Ford, Toyota, Google and YouTube.</p>
+</section>
+<script>
+const byId = id => document.getElementById(id);
+const reviews = [{positive:72,total:90},{positive:2,total:10}];
+const sum = key => reviews.reduce((total,r)=> total + r[key],0);
+function update(equalVideo) {
+ const share = equalVideo ? reviews.reduce((s,r)=>s+r.positive/r.total,0)/reviews.length : sum('positive')/sum('total');
+ byId('num').textContent = Math.round(share*100)+'%';
+ byId('eq').textContent = equalVideo ? '(80% + 20%) ÷ 2' : sum('positive')+' of '+sum('total')+' comments';
+ byId('reason').textContent = equalVideo ? 'Each review now has half the weight. The positive share falls by 24 percentage points even though the comments are unchanged.' : 'Review A accounts for 90% of the comments, so it has more influence on the result.';
+ byId('comments').setAttribute('aria-pressed',String(!equalVideo));
+ byId('videos').setAttribute('aria-pressed',String(equalVideo));
+}
+byId('comments').onclick = () => update(false);
+byId('videos').onclick = () => update(true);
+</script></main>
+<footer><div class="wrap foot"><span>Independent portfolio project · <a href="https://github.com/RashmithaPathirana/automotive-customer-intelligence">RashmithaPathirana on GitHub</a></span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></div></footer>
+</body></html>
