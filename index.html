@@ -2,7 +2,85 @@
 <html lang="en-AU"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Ford Ranger vs Toyota HiLux · Automotive Customer Intelligence Analytics</title><link rel="stylesheet" href="style.css">
+<title>Ford Ranger vs Toyota HiLux · Automotive Customer Intelligence Analytics</title><link rel="stylesheet" href="style.css" id="site-styles">
+<!-- Low-priority fallback for a local copy opened without the repository stylesheet. -->
+<style>
+@layer localPreview {
+:root{--ink:#112e31;--soft:#425f61;--paper:#f8f7f1;--teal:#006b62;--lime:#c6f597;--line:#d4dcd5}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0}
+a{color:var(--teal);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid #eb902f;outline-offset:4px}
+.skip{position:absolute;top:-100px;padding:1rem;background:white}.skip:focus{top:0}
+.wrap{width:min(1160px,90%);margin:auto}
+header,footer{border-bottom:1px solid var(--line)}
+.top,.brand,nav,.foot,.foot div,.result,.row{display:flex;align-items:center}
+.top,.foot{justify-content:space-between;gap:24px;padding:24px 0;flex-wrap:wrap}
+.brand,nav a,.cta{text-decoration:none;color:var(--ink);font-weight:650}
+.brand{gap:12px;letter-spacing:-.5px}
+.mark{display:flex;gap:3px;align-items:end;transform:skew(-17deg);padding:0 3px}
+.mark b{width:6px;height:13px;background:var(--teal)}.mark b:nth-child(2){height:21px}.mark b:nth-child(3){height:29px}
+nav,.foot div{gap:clamp(14px,2.4vw,32px);font-size:15px}
+nav a{font-weight:500;color:var(--soft)}nav a:hover,nav [aria-current]{color:var(--teal);text-decoration:underline;text-underline-offset:7px}
+.hero{padding:clamp(40px,6vw,90px) 0;display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:6%}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em;line-height:1.06}
+h1{font-size:clamp(45px,5.8vw,82px);margin:23px 0 28px}
+h1 span{font-style:italic;color:var(--teal);font-size:.74em}
+h2{font-size:clamp(34px,3.8vw,52px);margin:14px 0 18px}
+p{color:var(--soft);max-width:65ch}p+p{margin-top:16px}
+.eyebrow,.date{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.095em;color:var(--teal);text-transform:uppercase}
+.intro{font-size:clamp(20px,1.7vw,24px);line-height:1.45;color:var(--ink);letter-spacing:-.018em}
+.cta{display:inline-flex;gap:15px;margin-top:28px;border-bottom:2px solid var(--teal);padding-bottom:4px;color:var(--teal);font-size:16px}.cta:hover{color:var(--ink)}
+.demo{background:var(--ink);color:white;border-radius:20px;padding:clamp(24px,3vw,42px);font-size:15px;line-height:1.5}
+.demo h2{font-size:clamp(32px,3.2vw,45px);margin-bottom:10px}
+.demo p,.result span{color:#c7dad5}
+.demo .eyebrow,.result strong{color:var(--lime)}
+.switch{display:flex;padding:4px;background:#254347;border-radius:10px;margin:24px 0}
+button{color:white;font-family:inherit;font-size:14px;line-height:1.3;font-weight:600;cursor:pointer;border:0;flex:1;background:none;border-radius:7px;min-height:44px;padding:8px 4px}
+button[aria-pressed=true]{color:var(--ink);background:var(--lime)}
+button:hover{box-shadow:0 0 0 1px #9ac2bd}
+.row{color:#c7dad5;font-size:14px;gap:12px}.row b,.row strong{color:white}.row b{margin-left:auto}
+.track{height:9px;background:#395854;border-radius:8px;margin:8px 0 18px}.track>div{background:#88d5c7;height:100%;border-radius:inherit}
+.result{gap:20px;border-top:1px solid #49605e;margin:25px 0 9px;padding-top:19px;font-weight:600}.result strong{font-size:56px;line-height:1.1;letter-spacing:-.05em;font-weight:500}.result span{font-size:14px;font-weight:400}
+#reason{min-height:4.5em}
+.method{padding:48px 0 58px;border-top:1px solid var(--line)}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:34px}
+.columns>div{border-top:2px solid var(--teal);padding-top:18px}
+h3{font-size:20px;line-height:1.3;letter-spacing:-.025em;margin-bottom:9px}
+.columns p,.note p{font-size:16px}
+.note{background:#e7eee6;border-radius:16px;padding:clamp(22px,4vw,48px);margin-bottom:58px}
+.note h2{margin-top:0;font-size:34px}.note p{max-width:90ch}
+footer{border-top:1px solid var(--line);border-bottom:none}.foot{font-size:14px;color:var(--soft);padding:28px 0 36px}
+article{max-width:740px;margin:clamp(36px,6vw,80px) auto}article h1{margin:16px 0 12px}article h2{margin:38px 0 14px;font-size:34px}
+.date{color:var(--soft);margin-bottom:32px;letter-spacing:.05em}
+@media(max-width:900px){.hero,.columns{grid-template-columns:1fr;gap:32px}.hero,.method,.note{max-width:680px;margin-left:auto;margin-right:auto}h1{font-size:clamp(43px,9.5vw,76px)}#reason{min-height:3em}.demo h2{font-size:38px}.top{gap:16px}nav{gap:22px}.columns{gap:24px}}
+@media(max-width:520px){.brand{font-size:15px;gap:8px}.mark{gap:2px}.mark b{width:4px}.top{padding:16px 0}nav a{font-size:14px}.hero{padding:38px 0}h1{font-size:11.6vw;margin:16px 0 20px}.eyebrow{font-size:11px}.demo{padding:23px 18px}.demo h2{font-size:31px}.row{gap:6px;font-size:12px}.result strong{font-size:48px}button{font-size:13px}#reason{min-height:6em}.foot{gap:14px}.foot a{overflow-wrap:anywhere}}
+}
+</style>
+<style>
+.review-links{margin:0 auto 52px;padding:clamp(24px,3.4vw,42px) 0 0;border-top:1px solid var(--line)}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;margin-bottom:14px}
+.review-top h2{font-size:clamp(33px,3.3vw,44px);margin:9px 0 0}
+.review-policy{font-size:16px;font-weight:700}
+.review-links>p{max-width:86ch;font-size:16px}
+.review-links details{margin:22px 0 12px;border:1px solid #b6cac1;border-radius:14px;background:#fff}
+.review-links summary{display:flex;align-items:center;justify-content:space-between;list-style:none;background:#e7eee6;color:var(--ink);font-weight:650;padding:17px 23px;border-radius:13px;cursor:pointer;gap:14px}
+.review-links summary::-webkit-details-marker{display:none}
+.review-links details[open] summary{border-radius:13px 13px 0 0}
+.review-links summary:focus-visible{outline:3px solid #eb902f;outline-offset:4px}
+.review-links summary:hover{background:#deebe0}
+.source-chevron{width:11px;height:11px;border-bottom:2px solid var(--teal);border-right:2px solid var(--teal);transform:rotate(45deg) translate(-2px,-2px);margin-right:4px;flex-shrink:0}
+details[open] .source-chevron{transform:rotate(225deg) translate(-2px,-2px)}
+.review-grid{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:40px;padding:20px 30px}
+.review-actions>a{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-weight:650;gap:10px;text-decoration:none}
+.review-actions>a:hover{text-decoration:underline}
+.review-actions .review-small{margin-top:13px}
+.review-links .review-small{font-size:14px;line-height:1.5}
+.review-provider{display:flex;justify-content:center;align-items:center;min-height:130px;width:100%;max-width:395px;justify-self:center}
+.review-provider img{width:100%;height:auto}
+.assist{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:900px){.review-links{max-width:680px}}
+@media(max-width:720px){.review-grid{grid-template-columns:1fr;padding:18px;gap:12px}.review-links summary{padding:15px 17px}.review-top{gap:12px}.review-links .review-policy{display:inline-block;padding:2px 0}.review-provider{max-width:290px}}
+</style>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true"><b></b><b></b><b></b></span>Automotive Customer Intelligence</a><nav aria-label="Main"><a href="index.html" aria-current="page">Project</a><a href="privacy.html" >Privacy policy</a><a href="terms.html" >Terms of use</a></nav></div></header>
@@ -29,6 +107,35 @@
 <div><h3>Check the interpretation</h3><p>Code each feature separately. A driver can praise towing and criticise fuel use in the same sentence. Check a sample of labels by hand.</p></div>
 <div><h3>Explain the recommendation</h3><p>For each concern, record the evidence, trade-offs and next test. Explain why any major finding was set aside.</p></div>
 </div></section>
+<section id="reviews" class="review-links" aria-labelledby="review-title">
+  <div class="review-top">
+    <div>
+      <p class="eyebrow">Video discovery · Australia</p>
+      <h2 id="review-title">Find comparable reviews</h2>
+    </div>
+    <a class="review-policy" href="privacy.html">Privacy policy</a>
+  </div>
+  <p>Look for the same model year, engine and review format. These searches open on YouTube. The videos you find do not feed into the fictional example above.</p>
+  <details id="review-options">
+    <summary>
+      <span>Browse review searches</span>
+      <span class="source-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="review-grid">
+      <div class="review-actions">
+        <p class="eyebrow">Australian road tests</p>
+        <a href="https://www.youtube.com/results?search_query=Ford+Ranger+Australia+road+test+review" target="_blank" rel="noopener noreferrer">Ford Ranger reviews <span aria-hidden="true">↗</span><span class="assist"> on YouTube in a new tab</span></a>
+        <a href="https://www.youtube.com/results?search_query=Toyota+HiLux+Australia+road+test+review" target="_blank" rel="noopener noreferrer">Toyota HiLux reviews <span aria-hidden="true">↗</span><span class="assist"> on YouTube in a new tab</span></a>
+        <p class="review-small">Results open in a new tab. This page makes no YouTube API requests.</p>
+      </div>
+      <a class="review-provider" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube in a new tab">
+        <span id="provider-text">Visit YouTube ↗</span>
+        <img id="review-source" alt="YouTube" hidden referrerpolicy="no-referrer" decoding="async" width="1860" height="1047">
+      </a>
+    </div>
+  </details>
+  <p class="review-small">Expanding the searches loads a logo from Google, which receives your IP address. See the <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a>.</p>
+</section>
 <section class="note"><h2>Project status and data access</h2>
 <p>Automotive Customer Intelligence Analytics is in development. This public demonstration uses invented numbers. It contains no findings about either vehicle.</p>
 <p>The proposed private Python notebook would use <a href="https://www.youtube.com/">YouTube</a> API Services for public video metadata and comments. Any analysis, combination of data across channels or publication of results depends on permission for that use. This page makes no API calls.</p>
@@ -48,6 +155,27 @@ function update(equalVideo) {
 }
 byId('comments').onclick = () => update(false);
 byId('videos').onclick = () => update(true);
+// Load the original brand-site asset only after the visitor opens the search options.
+// Searches use ordinary links. No API key, embeds, analytics, cookies or data imports.
+const choices = byId('review-options');
+const sourceLogo = byId('review-source');
+sourceLogo.addEventListener('load', () => {
+  if (sourceLogo.naturalWidth > 0) {
+    sourceLogo.hidden = false;
+    byId('provider-text').hidden = true;
+  }
+});
+choices.addEventListener('toggle', () => {
+  if (choices.open && !sourceLogo.hasAttribute('src')) {
+    sourceLogo.src = 'https://www.gstatic.com/marketing-cms/assets/images/08/25/fffdc76145f28be3a1ca63859c4a/external-logo-core-1.png=n-w1860-h1047-fcrop64=1,00000000ffffffff-rw';
+  }
+});
+// Let the local, single-file preview open the corresponding published policy pages.
+if (window.location.protocol === 'file:') {
+  document.querySelectorAll('a[href="privacy.html"],a[href="terms.html"]').forEach(link => {
+    link.href = new URL(link.getAttribute('href'), 'https://rashmithapathirana.github.io/automotive-customer-intelligence/').href;
+  });
+}
 </script></main>
 <footer><div class="wrap foot"><span>Independent portfolio project · <a href="https://github.com/RashmithaPathirana/automotive-customer-intelligence">RashmithaPathirana on GitHub</a></span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></div></footer>
 </body></html>
